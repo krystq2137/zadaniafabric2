@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "zadania",
+  "version": "${version}",
+  "name": "Zadania Gracza",
+  "description": "Zadania dla gracza z panelem postepu wyswietlanym z prawej strony ekranu.",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pl.zadania.ZadaniaMod"],
+    "client": ["pl.zadania.ZadaniaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
